@@ -4,6 +4,7 @@ import { Box } from '@chakra-ui/react'
 import ProjectsPage from './projects/page'
 import AboutPage from './about/page'
 import EducationPage from './education/page'
+import Bot from '@/components/Bot'
 
 export default function HomePage() {
   return (
@@ -18,6 +19,10 @@ export default function HomePage() {
 
        <Box id="education" mb={12}>
         <EducationPage />
+      </Box>
+
+      <Box position={"fixed"} bottom={0} right={0} padding={"20px"}>
+        <Bot/>
       </Box>
     </>
   )
