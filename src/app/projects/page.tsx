@@ -79,7 +79,7 @@ export default function ProjectsPage() {
                 </Button>
               )}
             </Stack>
-            <SimpleGrid columns={3} gap="30px">
+            <SimpleGrid columns={3} minChildWidth="sm" gap="30px">
               {filteredProjects.map((project, i) => (
                 <ProjectCard key={i} {...project} />
               ))}
