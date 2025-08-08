@@ -15,7 +15,7 @@ export default function ProjectCard({ title, description, repo_link, app_link }:
         <Box bg="white" p={5} rounded="md" shadow="sm" minHeight={"200px"} _hover={{ shadow: 'md' }}>
           <Heading color="gray.600" size="md" mb={2}>{title}</Heading>
           <Text color="gray.600">{description}</Text>
-          {(repo_link !== "" && repo_link !== undefined) && <Link color="blue.600" href={repo_link}>Repo Link</Link>}
+          {(repo_link !== "" && repo_link !== undefined) && <Text color="blue.600">{repo_link}</Text>}
         </Box>
       </Link>
   )

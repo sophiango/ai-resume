@@ -14,7 +14,7 @@ export default function AboutPage() {
     <>
         <Heading as="h1" size="2xl" mb={4}>Hi, I’m Sophia Ngo 👋</Heading>
         <Text fontSize="lg">
-            I’m a software engineer and a mother, currently diving into AI by building small, useful tools. My portfolio highlights projects and experiments I've created while learning hands-on.
+            Innovative full-stack software engineer with hands-on experience at Apple and multiple impactful internships. Skilled in building high-performance, user-focused applications, with expertise spanning AI, automation, networking, and cloud technologies. Committed to continuous learning, quickly mastering new tools to solve complex problems and deliver results under tight deadlines. Background in Psychology and Software Engineering.
         </Text>
         <Stack style={{ margin: "10px" }}>
         <Flex align="center">

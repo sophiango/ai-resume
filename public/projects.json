@@ -11,45 +11,44 @@
     "description": "My first Model Context Protocol (MCP) using OpenWeatherMap public API, Google Gemini, NextJS, Chakra UI and Vercel",
     "repo_link": "https://github.com/sophiango/weather-travel-assistant-mcp",
     "app_link": "https://weather-travel-assistant-mcp-zcf6.vercel.app",
-    "tags": ["AI", "NextJS", "Gemini", "Vercel", "React", "Typescript"]
+    "tags": ["AI exploration", "Gemini", "Vercel", "NextJS"]
   },
   {
     "title": "👩🏽 A different resume",
     "description": "A personal project to showcase my work and current learning interest. Build with ❤️ using Vite, Typescript, Tailwind, Vercel and React chatbotify",
     "repo_link": "https://github.com/sophiango/tangerine",
-    "app_link": "https://tangerine-sophia-ngos-projects.vercel.app/"
+    "app_link": "https://tangerine-sophia-ngos-projects.vercel.app/",
+    "tags": ["chatbotify", "AI exploration", "Gemini", "Vercel", "React"]
   },
   {
     "title": "🚀 Rapid Deploy - Internal",
-    "description": "A full-stack scalable automated solution for qualifying and deploying tools in labs. Built with Python, Celery, React, Postgres, Grafana, Splunk and Kube"
+    "description": "A full-stack scalable automated solution for qualifying and deploying tools in labs. Built with Python, Celery, React, Postgres, Grafana, Splunk and Kube",
+    "tags": ["Python", "Full-stack", "Postgres", "React"]
   },
   {
     "title": "🧪 Overdrive - Internal",
     "description": "Testing end-to-end distributed system locally. Built with Java and Kube. Adopted by QA.",
-    "repo_link": "",
-    "app_link": ""
+    "tags": ["Java", "Kube"]
   },
   {
     "title": "👀 Data Debugger - Internal",
     "description": "A full stack web service that enable searching complex data. Built with Java and React. Used by QA",
-    "repo_link": "",
-    "app_link": ""
+    "tags": ["Full-stack", "Cassandra"]
   },
   {
     "title": "🎵 Music Social 1.0",
-    "description": "A server built with NodeJS, Java and Cassandra, delivering a high-scale, customer-facing social feature to millions of users, enabling music discovery and connection through userprofiles and following relationships"
+    "description": "A server built with NodeJS, Java and Cassandra, delivering a high-scale, customer-facing social feature to millions of users, enabling music discovery and connection through userprofiles and following relationships",
+    "tags": ["Backend", "NodeJS", "Cassandra"]
   },
   {
     "title": "🔎 Outlier detection - Internal - Internship at Apple",
     "description": "Am outlier detection service to automatically identify anomalies in large-scale datasets, improving system reliability and proactive issue detection in iCloud education. Built with Java",
-    "repo_link": "",
-    "app_link": ""
+    "tags": ["Java", "Machine Learning", "Backend"]
   },
   {
     "title": "💿 Database migration - Internship at SGI",
     "description": "This project addressed the need to modernize internal infrastructure by migrating legacy Sybase databases to PostgreSQL, improving maintainability, performance, and long-term support.",
-    "repo_link": "",
-    "app_link": ""
+    "tags": ["Postgres"]
   }
 ]
 
