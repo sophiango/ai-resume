@@ -44,7 +44,7 @@ Visit http://localhost:3000 in your browser.
 
 ## 📝 Editing Project Data
 
-1. Open src/data/projects.json
+1. Open public/projects.json
 2. Add or modify a project entry:
 ```
 {
