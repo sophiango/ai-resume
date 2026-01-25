@@ -8,7 +8,7 @@ export default function NavBar() {
       <Flex gap={6}>
         <Link href="#home">Home</Link>
         <Link href="#projects">Projects</Link>
-        <Link href="#about">About</Link>
+        <Link href="#education">Education</Link>
       </Flex>
     </Box>
   )

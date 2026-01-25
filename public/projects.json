@@ -1,72 +1,72 @@
 [
   {
+    "title": "Rapid Deploy - Apple Internal Platform",
+    "description": "Architected and built a production automation platform from ground up, orchestrating 50+ Kubernetes executors across dev/staging/prod environments with complex state management, reducing lab tool deployment time from 1 week to 1 day.",
+    "tags": ["Python", "FastAPI", "Kubernetes", "PostgreSQL", "React", "Production"]
+  },
+  {
+    "title": "Apple Music Friends - Backend Services",
+    "description": "Designed and implemented backend APIs serving millions of users with <100ms p95 latency, focusing on API design, data modeling, distributed caching strategies, and Cassandra query optimization to achieve 99.95% uptime.",
+    "tags": ["Node.js", "Java", "Cassandra", "Backend", "Production", "Microservices"]
+  },
+  {
+    "title": "Overdrive Test Harness - Apple Internal",
+    "description": "Architected containerized testing environment providing isolated local environments with complete data pipeline stack (Java services, Apache Spark, Cassandra), improving test reliability from 75% to 95%. Adopted by QA teams.",
+    "tags": ["Java", "Kubernetes", "Apache Spark", "Testing"]
+  },
+  {
+    "title": "AI Life Assistant",
+    "description": "A full-stack AI-powered life assistant built with Next.js and Chakra UI, integrating Google's Gemini model and deployed with Vercel to help brainstorm, organize thoughts, and answer daily questions.",
+    "repo_link": "https://github.com/sophiango/ai-life-assistant",
+    "app_link": "https://ai-life-assistant-sigma.vercel.app/",
+    "tags": ["AI", "Next.js", "Gemini", "Vercel", "React", "TypeScript"]
+  },
+  {
     "title": "TV Watch Streaming with PyFlink/Python",
-    "description": "Designed a streaming data pipeline with PyFlink, Flink SQL, Kafka, and Iceberg to ingest TV event data into a lakehouse using Docker.",
+    "description": "Designed a streaming data pipeline with PyFlink, Flink SQL, Kafka, and Iceberg to ingest TV event data into a lakehouse architecture using Docker.",
     "repo_link": "https://github.com/sophiango/tv-play-analytics",
-    "tags": ["Python", "PyFlink", "Iceberg", "Docker", "Kafka"]
+    "tags": ["Python", "PyFlink", "Iceberg", "Docker", "Kafka", "Data Pipeline"]
   },
   {
     "title": "TV Watch Streaming with Flink/Scala",
     "description": "Built a real-time data pipeline using Apache Flink SQL, Kafka, and Iceberg in Docker for streaming TV watch events and persisting them in a lakehouse architecture.",
     "repo_link": "https://github.com/sophiango/tv-play-analytics-scala",
-    "tags": ["Scala", "Flink", "Iceberg", "Docker", "Kafka"]
+    "tags": ["Scala", "Flink", "Iceberg", "Docker", "Kafka", "Data Pipeline"]
   },
   {
     "title": "Music Analytics with Airflow",
-    "description": "Implemented a simple data warehouse application that generate mock data, load into Postgres with SqlAlchemy, build fact tables to query with Sparksql, and automate the steps with Airflow.",
+    "description": "Implemented a data warehouse application that generates mock data, loads into Postgres with SQLAlchemy, builds fact tables to query with Spark SQL, and automates the ETL steps with Airflow.",
     "repo_link": "https://github.com/sophiango/data-warehouse-airflow",
-    "tags": ["PySpark", "Airflow", "Postgres"]
-  },
-  {
-    "title": "AI Life Assistant",
-    "description": "A full-stack AI-powered life assistant built with Next.js and Chakra UI, integrating Google's Gemini model and deploy with Vercel to help you brainstorm, organize thoughts, and answer daily questions — all from a simple interface.",
-    "repo_link": "https://github.com/sophiango/ai-life-assistant",
-    "app_link": "https://ai-life-assistant-sigma.vercel.app/",
-    "tags": ["AI", "NextJS", "Gemini", "Vercel", "React", "Typescript"]
+    "tags": ["PySpark", "Airflow", "PostgreSQL", "ETL"]
   },
   {
     "title": "Weather Travel Assistant",
-    "description": "My first Model Context Protocol (MCP) using OpenWeatherMap public API, Google Gemini, NextJS, Chakra UI and Vercel",
+    "description": "Model Context Protocol (MCP) implementation using OpenWeatherMap public API, Google Gemini, Next.js, Chakra UI and deployed with Vercel.",
     "repo_link": "https://github.com/sophiango/weather-travel-assistant-mcp",
     "app_link": "https://weather-travel-assistant-mcp-zcf6.vercel.app",
-    "tags": ["AI exploration", "Gemini", "Vercel", "NextJS"]
+    "tags": ["AI", "Gemini", "Vercel", "Next.js", "MCP"]
   },
   {
-    "title": "A different resume",
-    "description": "A personal project to showcase my work and current learning interest. Build with ❤️ using Vite, Typescript, Tailwind, Vercel and React chatbotify",
+    "title": "Interactive Resume (Tangerine)",
+    "description": "A personal project to showcase my work and learning interests. Built with ❤️ using Vite, TypeScript, Tailwind CSS, Vercel and React Chatbotify.",
     "repo_link": "https://github.com/sophiango/tangerine",
     "app_link": "https://tangerine-sophia-ngos-projects.vercel.app/",
-    "tags": ["chatbotify", "AI exploration", "Gemini", "Vercel", "React"]
+    "tags": ["React", "TypeScript", "Chatbotify", "AI", "Vercel"]
   },
   {
-    "title": "Rapid Deploy - Internal",
-    "description": "A full-stack scalable automated solution for qualifying and deploying tools in labs. Built with Python, Celery, React, Postgres, Grafana, Splunk and Kube",
-    "tags": ["Python", "Full-stack", "Postgres", "React"]
+    "title": "Data Debugger - Apple Internal",
+    "description": "A full-stack web service enabling complex data searching and debugging. Built with Java and React. Used by QA teams for data validation.",
+    "tags": ["Java", "React", "Cassandra", "Full-stack"]
   },
   {
-    "title": "Overdrive - Internal",
-    "description": "Testing end-to-end distributed system locally. Built with Java and Kube. Adopted by QA.",
-    "tags": ["Java", "Kube"]
+    "title": "Outlier Detection - Apple Internship",
+    "description": "An outlier detection service to automatically identify anomalies in large-scale datasets, improving system reliability and proactive issue detection in iCloud Education. Built with Java and machine learning techniques.",
+    "tags": ["Java", "Machine Learning", "Backend", "Internship"]
   },
   {
-    "title": "Data Debugger - Internal",
-    "description": "A full stack web service that enable searching complex data. Built with Java and React. Used by QA",
-    "tags": ["Full-stack", "Cassandra"]
-  },
-  {
-    "title": "Music Social 1.0",
-    "description": "A server built with NodeJS, Java and Cassandra, delivering a high-scale, customer-facing social feature to millions of users, enabling music discovery and connection through userprofiles and following relationships",
-    "tags": ["Backend", "NodeJS", "Cassandra"]
-  },
-  {
-    "title": "Outlier detection - Internal - Internship at Apple",
-    "description": "Am outlier detection service to automatically identify anomalies in large-scale datasets, improving system reliability and proactive issue detection in iCloud education. Built with Java",
-    "tags": ["Java", "Machine Learning", "Backend"]
-  },
-  {
-    "title": "Database migration - Internship at SGI",
-    "description": "This project addressed the need to modernize internal infrastructure by migrating legacy Sybase databases to PostgreSQL, improving maintainability, performance, and long-term support.",
-    "tags": ["Postgres"]
+    "title": "Database Migration - SGI Internship",
+    "description": "Modernized internal infrastructure by migrating legacy Sybase databases to PostgreSQL, improving maintainability, performance, and long-term support.",
+    "tags": ["PostgreSQL", "Database Migration", "Internship"]
   }
 ]
 

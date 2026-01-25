@@ -6,12 +6,12 @@ export default function Education() {
       <Heading mb={4}>Education</Heading>
       <VStack align="start" style={{ margin: "10px" }}>
         <Box>
-          <Text fontWeight="bold">B.S. in Psychology</Text>
-          <Text>Roger Williams University - 2018</Text>
+          <Text fontWeight="bold">M.S. in Software Engineering</Text>
+          <Text>San Jose State University — 2015</Text>
         </Box>
         <Box>
-          <Text fontWeight="bold">M.S. in Software Engineering</Text>
-          <Text>San Jose State University — 2020</Text>
+          <Text fontWeight="bold">B.A. in Psychology</Text>
+          <Text>Roger Williams University — 2012</Text>
         </Box>
       </VStack>
     </Box>
