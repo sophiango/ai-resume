@@ -14,7 +14,7 @@ export default function AboutPage() {
     <>
         <Heading as="h1" size="2xl" mb={4}>Hi, I'm Sophia Ngo 👋</Heading>
         <Text fontSize="lg">
-            Backend Software Engineer with 9+ years at Apple building scalable distributed systems, production automation platforms, and infrastructure tools. Expertise in microservices architecture, API design, system orchestration, and database optimization. Track record of architecting platforms that reduce deployment times by 85%, delivering automation tools that eliminate manual workflows, and accelerating engineering productivity across multiple teams.
+            Innovative full-stack software engineer with hands-on experience at Apple and multiple impactful internships. Skilled in building high-performance, user-focused applications, with expertise spanning AI, automation, and cloud technologies. Committed to continuous learning, quickly mastering new tools to solve complex problems and deliver results under tight deadlines. Background in Psychology and Software Engineering.
         </Text>
         <Stack style={{ margin: "10px" }}>
         <Flex align="center">
