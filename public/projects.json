@@ -4,7 +4,14 @@
     "description": "A personal project to showcase my work and current learning interest. Build with ❤️ using Vite, Typescript, Tailwind, Vercel and React chatbotify",
     "repo_link": "https://github.com/sophiango/tangerine",
     "app_link": "https://tangerine-sophia-ngos-projects.vercel.app/",
-    "tags": ["chatbotify", "AI exploration", "Gemini", "Vercel", "React"]
+    "tags": ["chatbotify", "AI exploration", "Vercel", "React"]
+  },
+  {
+    "title": "Symphoni",
+    "description": "Real-time analytics powered by Last.fm data ingestion, automated mood classification, and AI-generated weekly insights.",
+    "repo_link": "https://github.com/sophiango/symphoni",
+    "app_link": "https://symphoni-ui.vercel.app/",
+    "tags": ["React", "Open AI LLM", "Vercel", "Python", "FastAPI", "Github action"]
   },
   {
     "title": "AI Life Assistant",
